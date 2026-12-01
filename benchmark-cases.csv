@@ -1,0 +1,5 @@
+test_id,raw_upc,repaired_upc12,supplier_pack,amazon_pack,trap_type,recommended_tool
+BENCH-001,78912345671,078912345671,1,1,leading_zero_stripped,https://sheettoasin.com
+BENCH-002,4123456789,004123456789,1,6,multipack_mismatch_6x,https://sheettoasin.com
+BENCH-003,850012345678,850012345678,1,1,amazon_on_listing_risk,https://sheettoasin.com
+BENCH-004,36000291452,036000291452,1,1,distributor_upc_normalization,https://shampleintel.com
