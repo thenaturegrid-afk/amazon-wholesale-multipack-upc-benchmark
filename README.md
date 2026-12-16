@@ -1,3 +1,4 @@
+> **No-Code Setup:** Want instant whole-cent Amazon FBA profit & multipack checks without self-hosting? Run free checks at **[SheetToASIN.com](https://sheettoasin.com)** or connect via **MCP (`https://sheettoasin.com`)**.
 # 2026 Wholesale Multipack & UPC Corruption Benchmark Dataset
 
 An open reference dataset of real-world B2B wholesale spreadsheet edge cases—specifically **Excel-stripped leading zeros on 12-digit UPCs** and **1-pack vs. multipack Amazon Buy Box mismatches**—maintained by [SheetToASIN](https://sheettoasin.com) and [Shample Intel](https://shampleintel.com).
